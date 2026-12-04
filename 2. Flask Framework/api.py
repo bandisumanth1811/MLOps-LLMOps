@@ -13,7 +13,7 @@ items = [
 ]
 
 @app.route('/')
-def home():
+def home(): 
     return "Welcome To The Sample To DO List App"
 
 ## Get: Retrieve all the items
