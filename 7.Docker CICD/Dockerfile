@@ -4,7 +4,7 @@ WORKDIR /app
 
 COPY . /app
 
-RUN pip install req.txt
+RUN pip install -r req.txt
 
 EXPOSE 5000
 
